@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Didi 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      color: #333;
+      text-align: center;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 3em;
+      margin-top: 50px;
+      color: #fff;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+    p {
+      font-size: 1.3em;
+      margin: 20px auto;
+      width: 80%;
+      color: #fff;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+    }
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 80px;
+      height: 120px;
+      background: radial-gradient(circle at 30% 30%, #ff9a9e, #ff6a88);
+      border-radius: 50% 50% 50% 50%;
+      animation: rise 10s infinite ease-in;
+    }
+    @keyframes rise {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-110vh); opacity: 0; }
+    }
+    .balloon:after {
+      content: "";
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      width: 2px;
+      height: 30px;
+      background: #fff;
+      transform: translateX(-50%);
+    }
+    footer {
+      position: absolute;
+      bottom: 20px;
+      width: 100%;
+      font-size: 1em;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎂 Happy Birthday Didi! 🎂</h1>
+  <p>Wishing you lots of happiness, health, and endless smiles on your special day. May your dreams come true and your year be filled with love and success! 💐✨</p>
+
+  <!-- Balloons -->
+  <div class="balloon" style="left:10%; animation-delay:0s;"></div>
+  <div class="balloon" style="left:30%; animation-delay:2s; background: radial-gradient(circle at 30% 30%, #a1c4fd, #c2e9fb);"></div>
+  <div class="balloon" style="left:50%; animation-delay:4s; background: radial-gradient(circle at 30% 30%, #fbc2eb, #a6c1ee);"></div>
+  <div class="balloon" style="left:70%; animation-delay:1s; background: radial-gradient(circle at 30% 30%, #fddb92, #d1fdff);"></div>
+  <div class="balloon" style="left:90%; animation-delay:3s; background: radial-gradient(circle at 30% 30%, #ffecd2, #fcb69f);"></div>
+
+  <footer>Made with ❤️ for you</footer>
+</body>
+</html>
